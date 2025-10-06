@@ -1,0 +1,5 @@
+/content/gpupanorama/build/CMakeFiles/cpu_stitch.dir
+/content/gpupanorama/build/CMakeFiles/cpu_vis.dir
+/content/gpupanorama/build/CMakeFiles/gpupanorama.dir
+/content/gpupanorama/build/CMakeFiles/edit_cache.dir
+/content/gpupanorama/build/CMakeFiles/rebuild_cache.dir
